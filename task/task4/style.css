@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body,
+html{
+    width: 100%;
+    height: 1080px;
+    background-color: #f7f7f7;
+}
+
+.navbar{
+    width: 100%;
+    height: 136px;
+}
+
+.navbar .top-nav{
+    width: 100%;
+    height: 60px;
+}
+
+.navbar .top-nav .contact{
+    position: absolute;
+    top: 20px;
+    left: 160px;
+    display: flex;
+    gap: 32px;
+    width: 435px;
+    height: 27px;
+}
+
+.navbar .top-nav .contact .ph-n{
+    display: flex;
+    width: 175px;
+    height: 27px;
+    gap: 16px;
+}
+
+.navbar .top-nav .contact .ph-n img{
+    position: relative;
+    top: -3px;
+}
+
+.navbar .top-nav .contact .ph-n p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    font-family: "Poppins", sans-serif;
+    color: #313131;
+}
+
+.navbar .top-nav .so-i{
+    position: absolute;
+    display: flex;
+    top: 18px;
+    left: 1568px;
+    width: 192px;
+    height: 24px;
+    gap: 32px;
+}
+
+.navbar hr{
+    position: absolute;
+    width: 1598px;
+    top: 59px;
+    left: 160px;
+    opacity: 50%;
+    color:#909090 ;
+}
+
+.navbar .logo{
+    position: absolute;
+    top: 79px;
+    left: 160px;
+}
+
+.navbar .nav-menu{
+    position: absolute;
+    list-style: none;
+    display: flex;
+    top: 92px;
+    left: 662px;
+    gap: 56px;
+}
+
+.navbar .nav-menu .nav-item{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    font-family: "Poppins", sans-serif;
+    color: #313131;
+}
+
+.navbar .nav-menu #more{
+    position: absolute;
+    display: flex;
+    gap: 8px;
+}
+
+.navbar .nav-item img{
+    position: relative;
+    top: -2px; 
+}
+
+.navbar  .signin{
+    position: absolute;
+    top: 90px;
+    left: 1505px;
+    width: 72px;
+    height: 56px;
+    border-radius: 16px;
+    padding: 8px;
+    gap: 8px;
+    color: #F5993C;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 40%;
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar .signup-form{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    color: #FFFFFF;
+    font-weight: 400;
+    line-height: 100%;
+    top: 73px;
+    left: 1611px;
+    background-color: #F5993C;
+    width: 149px;
+    height: 60px;
+    border-radius: 32px;
+}
+
+.text-box{
+    position: absolute;
+    width: 784px;
+    height: 372px;
+    top: 236px;
+    left: 160px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.text-box p{
+    font-size: 96px;
+    font-weight: 400;
+    line-height: 112px;
+    font-family: "Bebas Neue", sans-serif;
+    color: #313131;
+}
+
+.text-box span{
+    font-size: 24px;
+    line-height: 40px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: #909090;
+}
+
+.text-box .learn{
+    position: absolute;
+    top: 315px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    width: 149px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    color: #313131;
+    height: 60px;
+    border-radius: 32px;
+    border: 1px solid #313131;
+}
+
+.text-box .play{
+    position: absolute;
+    left: 135px;
+    top: 296px;
+    width: 179px;
+    height: 48px;
+}
+
+.text-box .text-p{
+    position: absolute;
+    width: 115px;
+    top: 40px;
+    left: 110px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    font-family: "Poppins", sans-serif;
+    color: #313131;
+}
+
+.section .back-g{
+    position: absolute;
+    top: 216px;
+    left: 944px;
+}
+
+.section .back-c{
+    position: absolute;
+    top: 240px;
+    left: 880px;
+}
+
+.section .container{
+    position: relative;
+    display: flex;
+    width: 1200px;
+    height: 60px;
+    top: 555px;
+    left: 160px;
+    border-radius: 96px;
+    padding: 34.5px 0px 34.5px 62px;
+    gap: 32px;
+    background-color: #fff;
+    box-shadow: 50px 24px 50px 40px #0000000d;
+}
+
+.hr{
+    position: absolute;
+    height: 60px;
+    border: 1px solid #9090906c;
+    left: 480px;
+
+}
+
+.section .container .option{
+    width: 192px;
+    height: 62px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+
+.section .container .option .title{
+    width: 100px;
+    height: 27px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+    font-family: "Poppins", sans-serif;
+    color: #909090;
+}
+
+.section .container .option .in-op{
+    display: flex;
+    width: 300px;
+    height: 27px;
+    gap: 24px;
+}
+
+.section .container .option .in-op .text-op{
+    font-family: "Poppins", sans-serif;
+    position: relative;
+    width: 170px;
+    height: 27px;
+    font-size: 18px;
+    line-height: 100%;
+    font-weight: 500;
+    top: 5px;
+    left: -16px;
+}
+
+.section .container .option .in-op .down-ch1{
+    position: relative;
+    left: -100px;
+}
+
+.section .container .option .in-op .down-ch2{
+    position: relative;
+    left: -65px;
+}
+
+.section .container .option .in-op .down-ch3{
+    position: relative;
+    left: -65px;
+}
+
+.section .container .search{
+    position: absolute;
+    top: 27px;
+    left: 1020px;
+    width: 200px;
+    height: 60px;
+    border-radius: 96px;
+    padding: 8px;
+    gap: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    color: #fff;
+    background-color: #6ED4D4;
+}
+
+.fo{
+    position: absolute;
+    top: 890px;
+    width: 100%;
+    height: 200px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fo .img{
+    position: absolute;
+    width: 1600px;
+    height: 54px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    opacity: 50%;
+}
